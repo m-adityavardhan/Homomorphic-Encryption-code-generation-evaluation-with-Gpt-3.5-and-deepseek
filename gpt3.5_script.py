@@ -6,9 +6,9 @@ from sklearn.metrics.pairwise import cosine_similarity
 import openai
 from dotenv import load_dotenv
 
-# ——— Configuration ———
 load_dotenv()
-openai.api_key = os.getenv("API_KEY")
+
+openai.api_key = os.getenv("API_KEY") 
 MODEL_NAME      = "gpt-3.5-turbo"
 MAX_TOKENS      = 3000
 TEMPERATURE     = 0.3

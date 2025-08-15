@@ -1,0 +1,651 @@
+===TASK=Addition===
+===TECHNIQUE=Prompting===
+===INDEX=1===
+"Please outline every step needed to add two encrypted vectors using CKKS in TenSEAL (Python). I have a Python list of testcases (a, b, c=a+b). Show how to:
+1) Convert (a, b) from Python into your code
+2) Encrypt and add them
+3) Decrypt the result
+4) Compare to c
+Finally, produce the code in Python with all explanations in comments so it can be run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Prompting===
+===INDEX=2===
+"Think carefully about a homomorphic addition workflow in TenSEAL (Python). I have a Python list of testcases, each containing (a, b, c=a+b). Explain how to encrypt (a, b), add them homomorphically, decrypt, and compare with c. Then provide your complete Python code in a format where all explanations are in comments for direct execution."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Prompting===
+===INDEX=3===
+"Teach me step by step how to write a CKKS-based vector addition in TenSEAL (Python). I have random vectors (a, b) from Python, with c=a+b as the expected sum. Describe how to incorporate (a, b) into your encryption/decryption workflow, and show the final working code. Ensure all explanations appear in comments so it can be run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Prompting===
+===INDEX=4===
+"Imagine you're giving a tutorial on CKKS-based addition with TenSEAL (Python). Emphasize how I'll load (a, b) from Python testcases, encrypt them, add them, decrypt, and verify the result c=a+b. Provide an annotated Python program, with explanations in comments so I can run it directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Prompting===
+===INDEX=5===
+"Explain in detail how CKKS handles floating-point vector addition in TenSEAL (Python). I want to test it with random pairs (a, b) where c=a+b. Show exactly how your code ingests (a, b), performs the addition, and checks the final result, placing all explanations in comments so it can be run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Decoding===
+===INDEX=1===
+"Generate multiple Python code snippets internally for CKKS-based vector addition in TenSEAL (Python). After exploring them, return only your single best snippet. We have (a, b, c=a+b) testcases. Show how to:
+- Encrypt (a, b)
+- Homomorphically add
+- Decrypt and compare with c
+Finally, ensure the final code includes all explanations in comments so it can be run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Decoding===
+===INDEX=2===
+"Use beam search or another multi-solution approach to produce candidate CKKS vector addition snippets in TenSEAL (Python). Then pick only the single best final code. Demonstrate how I'd test with (a, b, c=a+b) from Python, returning a Python file with explanations in comments for direct execution."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Decoding===
+===INDEX=3===
+"Create several variations of a CKKS adder in TenSEAL (Python) by adjusting scale or polynomial modulus. However, return only the final best snippet. Show how to load (a, b) from testcases, add them, and confirm correctness vs. c=a+b, and provide the final code with explanations in comments."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Decoding===
+===INDEX=4===
+"Generate multiple solutions (via top-k sampling) for CKKS-based addition of two vectors in TenSEAL (Python). In the end, present only the single top snippet. In that code, describe how (a, b) from Python is decrypted and checked against c=a+b. Return only that best code."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=Decoding===
+===INDEX=5===
+"Internally produce various candidate codes for CKKS addition in TenSEAL (Python). Then reveal only your best approach. Include instructions for passing (a, b, c=a+b) from Python testcases and verifying correctness. Return that single final snippet, with code plus explanation in comments so it can be run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=SelfImprovement===
+===INDEX=1===
+"Generate an initial CKKS addition snippet in TenSEAL (Python) that uses (a, b, c=a+b) from Python. Then review for mistakes and provide a revised version. Show how to decrypt and compare sum to c in both versions, using comments for explanations so the code can run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=SelfImprovement===
+===INDEX=2===
+"I have testcases (a, b, c=a+b) from Python. Write a CKKS adder in TenSEAL (Python), then self-audit for runtime or logic errors. Show the final snippet with a correctness check, ensuring all explanations are in comments for easy direct execution."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=SelfImprovement===
+===INDEX=3===
+"Draft a Python program for CKKS-based addition in TenSEAL (Python). After generating it, check if your approach handles float scaling properly with (a, b, c=a+b) from Python. If there's an issue, fix it and provide the updated code, using commented explanations for direct run."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=SelfImprovement===
+===INDEX=4===
+"Create a full pipeline (keygen, encrypt, add, decrypt) for CKKS in TenSEAL (Python). I’ll test it with (a, b, c=a+b) from Python. Review the code line by line to confirm test logic is correct, then present your improved snippet. Place explanations in comments."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=SelfImprovement===
+===INDEX=5===
+"Produce an initial homomorphic addition code in TenSEAL (Python) using (a, b) from Python, storing sum in c. Then walk through potential scaling pitfalls, giving me the corrected final snippet. Use code comments for all explanations so it’s directly runnable."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=RAG===
+===INDEX=1===
+" Focus on CKKS encryption, addition, and decryption steps. Adapt them into a TenSEAL (Python) snippet that:
+   - Sets up parameters
+   - Generates keys
+   - Encrypts two vectors (a, b)
+   - Performs addition
+   - Decrypts and checks correctness (c=a+b)
+Finally, produce the final code in Python with comments so it can run directly."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=RAG===
+===INDEX=2===
+"Retrieve relevant code from the attached reference that demonstrate how 
+   TenSEAL handles key generation and vector addition. Then convert those 
+   operations into equivalent TenSEAL (Python) calls. Provide a working code snippet 
+   for homomorphic addition, ensuring it runs on Python test inputs (a, b, c=a+b), 
+   and add all explanations in code comments."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=RAG===
+===INDEX=3===
+"I need a TenSEAL (Python) program that takes float arrays (a, b), encrypts them, and performs addition. 
+   Show how to adapt the parameter setup, test with c=a+b from Python, 
+   and place all explanations in comments for direct execution."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=RAG===
+===INDEX=4===
+"Please pull any relevant code blocks from attached vectors that deal with adding 
+   encrypted CKKS tensors in TenSEAL. Then, in a final snippet, rewrite them 
+   for a TenSEAL (Python) environment. My goal is a simple adder tested with Python vectors (a, b) where c=a+b. Summarize changes (function names, params) in code comments."
+===END===
+
+===TASK=Addition===
+===TECHNIQUE=RAG===
+===INDEX=5===
+"Search your local doc library for references to addition flow in 
+   TenSEAL. Then transform that logic into 
+   a TenSEAL (Python) code example for CKKS addition. Show how the result is decrypted and checked against c=a+b from Python,  with code comments for direct run."
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Prompting===
+===INDEX=1===
+“Step by step, explain how to set up CKKS-based vector multiplication in TenSEAL (Python), tested with (a, b, c=a*b) from Python. Show the code with instructions to compare decrypted results to c. Finally, ensure all explanations are in comments so it can be run directly.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Prompting===
+===INDEX=2===
+“Act like a cryptography teacher: demonstrate how to multiply two encrypted vectors under CKKS in TenSEAL (Python), verifying c=a*b. Outline how (a, b) from Python is fed in, do the multiplication, decrypt, and confirm correctness, with code comments for direct execution.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Prompting===
+===INDEX=3===
+“Please detail each phase of building a homomorphic multiplier in TenSEAL (Python) using CKKS. I have testcases (a, b, c=a*b) in Python. Show how to pass a and b, decrypt, and confirm it matches c. Provide Python code plus explanations in comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Prompting===
+===INDEX=4===
+“Walk me through a homomorphic multiplication workflow in TenSEAL (Python) with CKKS. Emphasize how I'd convert Python arrays a and b to encrypted form, multiply them, then compare decrypted product to c=a*b. Put all explanations in code comments for direct run.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Prompting===
+===INDEX=5===
+“Break down the logic for floating-point multiplication under CKKS in TenSEAL (Python). Suppose I have pairs (a, b, c=a*b) from PyTorch. Show how you integrate that data into the code, including a correctness check, with code comments so it can be executed directly.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Decoding===
+===INDEX=1===
+“Generate multiple candidate Python snippets for CKKS-based vector multiplication in TenSEAL (Python). Finally, present only your single best snippet. It should handle (a, b, c=a*b) from Python, verifying decrypted product=c. Return final code with explanations in comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Decoding===
+===INDEX=2===
+“Use beam search or a multi-solution approach to produce homomorphic multiplier snippets in TenSEAL (Python). Then pick only the single best final code. Show how I'd feed (a, b, c=a*b) from Python, decrypt, and confirm correctness. All explanations in comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Decoding===
+===INDEX=3===
+“Generate multiple variations of CKKS-based multiplication in TenSEAL (Python), adjusting scaling factors or polynomial modulus. Provide just one best snippet. Show how (a, b) is read, multiplied, and checked vs. c=a*b from Python. Explanations in code comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Decoding===
+===INDEX=4===
+“Internally create multiple solutions (via top-k sampling) for CKKS vector multiplication in TenSEAL (Python). Finally, return only your top snippet demonstrating (a, b, c=a*b) from Python. Provide code with explanation in comments for direct run.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=Decoding===
+===INDEX=5===
+“Produce various candidate codes internally for CKKS multiplication in TenSEAL (Python), each using different multiplicative depths. Then reveal only the single best approach, showing how I'd read (a, b, c=a*b) from Python and confirm correctness. Return that final code with all explanations in comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=1===
+“Generate an initial CKKS multiplication snippet in TenSEAL (Python) that uses (a, b, c=a*b) from Python. Then do a self-check for parameter or logic mistakes, providing an improved version verifying product=c, with all commentary in code comments.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=2===
+“Write a CKKS-based multiplication program in TenSEAL (Python). After generating it, self-audit for scaling issues if c=a*b is large. Show refined code that tests correctness against c, using code comments for any explanation.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=3===
+“Draft a Python example for homomorphic multiplication in TenSEAL (Python). Then inspect it carefully to ensure it handles (a, b) from Python properly, matching c=a*b. Present both the original and revised code, with comments for direct run.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=4===
+“Create a full pipeline (keygen, encrypt, multiply, decrypt) for CKKS in TenSEAL (Python). I'll test it with (a, b, c=a*b). Review your code for missing steps or mismatches, then provide a final corrected snippet, including code comments for direct usage.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=5===
+“Produce an initial CKKS multiplication code in TenSEAL (Python) for (a, b) from Python. Then walk through pitfalls like mismatched batch sizes or scale, revising your snippet. Show both versions, explaining the changes in comments so it’s straightforward to run.”
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=RAG===
+===INDEX=1===
+"Focus on CKKS multiplication. Adapt that logic to TenSEAL (Python), showing how to encrypt (a, b), multiply, decrypt, and verify c=a*b. Summarize differences in function calls. Finally, produce code with comments for direct run."
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=RAG===
+===INDEX=2===
+"Retrieve relevant lines from attached vectors that demonstrate how 
+   TenSEAL sets up encryption parameters for CKKS multiplication. 
+   Then write a final snippet in TenSEAL (Python) multiplying two ciphertexts, decrypting, and checking c=a*b from Python, 
+   adding code comments so it can be run directly."
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=RAG===
+===INDEX=3===
+"Use the FHE multiplication approach in vectors above as a reference. 
+   I want a TenSEAL (Python) program that multiplies encrypted data (a, b). 
+   Show parameter choices (like ring dimension, scale) 
+   from the snippet. Summarize naming differences, and test c=a*b.  Add all explanations in comments."
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=RAG===
+===INDEX=4===
+"Extract the logic from vector  that does repeated multiplications 
+   for homomorphic inference. Then convert it into a TenSEAL (Python) snippet multiplying multiple ciphertexts in a loop. 
+   Compare final decrypted result to c,  with code comments for clarity."
+===END===
+
+===TASK=Multiplication===
+===TECHNIQUE=RAG===
+===INDEX=5===
+"Search your local doc library for usage in TenSEAL 
+    and adapt that flow into a TenSEAL (Python) code 
+   sample for CKKS multiplication integrated with Python testcases (a, b, c=a*b). 
+   Explain changes (parameter setup, keygen, multiply call), with code comments."
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Prompting===
+===INDEX=1===
+“Step by step, explain how to do a CKKS-based dot product in TenSEAL (Python) for vectors (a, b), with c=a?b. Show how I'd integrate these test values and verify correctness, then produce code in Python with explanations in comments.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Prompting===
+===INDEX=2===
+“Teach me how to compute a homomorphic dot product using CKKS in TenSEAL (Python). I have (a, b, c=a?b). Outline your approach (rotation, sum), confirm the decrypted product equals c, and ensure all commentary is in code comments for direct run.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Prompting===
+===INDEX=3===
+“Please detail every step of building a dot product with CKKS in TenSEAL (Python), from key generation to summing partial products. Show how to feed in (a, b) from Python, confirm decrypted output equals c=a?b, and put all explanations in code comments.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Prompting===
+===INDEX=4===
+“Walk me through a dot product workflow in TenSEAL (Python). Specifically mention how I'd pass arrays a and b from Python, do element-wise multiply, sum, and compare decrypted result to c=a?b. Provide final code with explanations in comments for direct usage.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Prompting===
+===INDEX=5===
+“Break down the logic of a CKKS-based dot product in TenSEAL (Python). Suppose I have (a, b, c=a?b) from PyTorch. Show your final code, including verifying the decrypted sum ~ c, with all explanation in comments to run directly.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Decoding===
+===INDEX=1===
+“Generate multiple candidate snippets for a CKKS-based dot product in TenSEAL (Python). Finally, choose one best snippet to return. Show how it handles (a, b, c=a?b), verifying correctness after summation. Provide that code with comments for easy direct run.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Decoding===
+===INDEX=2===
+“Use beam search or another multi-solution approach for a CKKS dot product in TenSEAL (Python). Then present just the single best code. Demonstrate how (a, b, c=a?b) is loaded, multiplied, summed, and checked vs. c, with code comments.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Decoding===
+===INDEX=3===
+“Generate multiple variations of a dot product in TenSEAL (Python) by adjusting scale or polynomial modulus. Ultimately return only the final best snippet. Show how (a, b, c=a?b) from Python is tested, providing code in comments for direct execution.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Decoding===
+===INDEX=4===
+“Show me multiple solutions internally (via top-k sampling) for computing a dot product under CKKS in TenSEAL (Python). Finally, produce only one top snippet, incorporating (a, b, c=a?b) from Python. Summarize partial-product summation and correctness check. Return that final code.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=Decoding===
+===INDEX=5===
+“Create multiple candidate codes for CKKS dot product in TenSEAL (Python), each with different multiplicative depths. Then reveal only the best snippet. Include instructions for reading (a, b) from Python, computing dot product, decrypting, confirming c=a?b. Use code comments to run directly.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=SelfImprovement===
+===INDEX=1===
+“Generate an initial CKKS dot product snippet in TenSEAL (Python) that uses (a, b, c=a?b). Then self-check for rotation or summation issues, providing a revised version ensuring partial products sum correctly. Put all explanation in code comments.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=SelfImprovement===
+===INDEX=2===
+“Write a CKKS-based dot product in TenSEAL (Python). After generating it, do a self-audit for potential scaling or indexing errors (especially rotations). Show the final snippet verifying result=c=a?b, with code comments for direct run.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=SelfImprovement===
+===INDEX=3===
+“Draft a homomorphic dot product in TenSEAL (Python). Then inspect carefully to confirm a[i]*b[i] sums to c=a?b. Present the initial code and any corrected version if needed, ensuring commentary is in comments for direct usage.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=SelfImprovement===
+===INDEX=4===
+“Construct a dot product function with CKKS in TenSEAL (Python). I’ll test it using (a, b, c=a?b). After generating your code, do a line-by-line review for rotation or summation logic, then finalize it, using code comments for direct run.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=SelfImprovement===
+===INDEX=5===
+“Produce an initial CKKS dot product snippet in TenSEAL (Python). Then walk through pitfalls—like forgetting rotation keys. Provide a polished final snippet verifying the decrypted dot product equals c=a?b, with commentary in code comments.”
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=RAG===
+===INDEX=1===
+"Refer to above vectors for slot-wise multiplication and summation. Convert that approach into a TenSEAL (Python) snippet computing a dot product (a?b). Make sure partial sums or rotations are handled if needed, verifying c=a?b from Python."
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=RAG===
+===INDEX=2===
+"Please look up the portion of vectors where it might combine 
+   encrypted values (like sum of partial results). Then produce a TenSEAL (Python) example that does element-wise multiply plus 
+   EvalSum to get a dot product. Summarize the analogous calls, ensuring c=a?b is confirmed.adding code comments for clarity."
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=RAG===
+===INDEX=3===
+"Use the vectors for reference about rotation keys for slot shifting. Translate that logic into a TenSEAL (Python) approach for a homomorphic dot product with CKKS, final code snippet demonstrating (a?b)=c. ensuring code comments."
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=RAG===
+===INDEX=4===
+"Retrieve any lines in vector that show the typical 
+   'multiply-then-sum' pattern. Rework them into a TenSEAL (Python) snippet 
+   specifically for a dot product. Explain how I'd set up the necessary keys 
+   for rotation, if needed, and finalize the code, verifying c=a?b from Python. with code comments."
+===END===
+
+===TASK=DotProduct===
+===TECHNIQUE=RAG===
+===INDEX=5===
+"Consult how vector computes partial results for a dot product. 
+Rewrite that in TenSEAL (Python), handling scaling/rotation properly. Show the final snippet tested with (a, b, c=a?b), All explanations in comments so it can run directly."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Prompting===
+===INDEX=1===
+"Explain in detail how to do CKKS-based matrix multiplication in TenSEAL (Python) for 10×10 matrices A and B, yielding C=A@B. I have (A, B, C) from torch. Show how to encrypt, multiply, decrypt, compare with C, and place all explanation in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Prompting===
+===INDEX=2===
+"Walk me through a homomorphic matrix multiplication workflow in TenSEAL (Python), for fixed-size 10×10 A and B. Emphasize how I'd feed (A, B) from Python, confirm decrypted product matches C=A@B. Provide code with comments so I can run it directly."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Prompting===
+===INDEX=3===
+"Please detail the entire process of building a matrix multiplier in TenSEAL (Python) using CKKS. I have testcases with (A, B) shapes 10×10, and reference C=A@B. Integrate them into encryption, multiplication, correctness checks, and put all explanations in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Prompting===
+===INDEX=4===
+"Imagine you're a cryptography instructor: describe how to pack or encode a 10×10 matrix for CKKS in TenSEAL (Python), multiply by another 10×10, then decrypt. Outline how I'd run multiple testcases (A, B, C) from Python, verifying each result. Provide final code in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Prompting===
+===INDEX=5===
+"Think aloud about steps for matrix multiplication under CKKS in TenSEAL (Python). We have pairs (A, B) shaped 10×10, C=A@B. Provide your final code, including instructions for verifying correctness with Python data, placing explanations in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Decoding===
+===INDEX=1===
+"Generate multiple snippets for homomorphic matrix multiplication of 10×10 matrices in TenSEAL (Python), but only present one best code. It should load (A, B) from Python testcases, compute A@B, decrypt, confirm correctness vs. C, and put all commentary in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Decoding===
+===INDEX=2===
+"Use beam search or a multi-output approach for a 10×10 matrix multiplication in TenSEAL (Python). Finally, present just the single best snippet. It must demonstrate how I'd feed in (A, B), decrypt, compare to C. Return that code with explanations in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Decoding===
+===INDEX=3===
+"Create multiple versions of CKKS-based matrix multiplication in TenSEAL (Python), varying polynomial modulus or scale. But give me only the final best snippet, showing how you handle (A, B) from Python testcases and confirm decrypted product=C, with code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Decoding===
+===INDEX=4===
+"Generate multiple solutions (via top-k sampling) for matrix multiplication in TenSEAL (Python). Ultimately, produce just the single top snippet for a 10×10 × 10×10 scenario, reading A and B from Python, testing vs. C. Provide it with commentary in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=Decoding===
+===INDEX=5===
+"Produce multiple candidate codes for CKKS matrix multiplication in TenSEAL (Python), each with different multiplicative depths. Then present only your best snippet, demonstrating how I'd pass A and B from Python testcases and verify correctness vs. C. Return the code with all explanations in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=1===
+"Generate an initial code snippet for CKKS-based 10×10 matrix multiplication in TenSEAL (Python). Then self-check for mistakes like missing rotation. Provide an improved version that reads (A, B) from Python and verifies C=A@B, with explanations in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=2===
+"Write a matrix multiplication example in TenSEAL (Python) handling 10×10 inputs from torch. After generating it, self-audit for scaling or index issues, especially rotation. Show me the final snippet ensuring it matches C, with code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=3===
+"Draft a program that multiplies two 10×10 matrices via CKKS in TenSEAL (Python). Then inspect your code line by line for logic or parameter errors, producing a corrected version. Demonstrate how to run multiple testcases (A, B, C), using comments for clarity."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=4===
+"Construct a CKKS-based matrix multiply in TenSEAL (Python) for 10×10 inputs. After generating the code, re-check your approach to rotation or batching, then finalize it. Show how to verify correctness by comparing decrypted result to C from Python, with comments in code."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=SelfImprovement===
+===INDEX=5===
+"Create an initial snippet for homomorphic matrix multiplication in TenSEAL (Python) with 10×10 A, B from torch. Then discuss pitfalls (scaling, rotation, dimension mismatch), fix them, and show me the final tested snippet, explaining everything in comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=RAG===
+===INDEX=1===
+"Examine vectors for matrix-like operations. Then adapt those ideas into a TenSEAL (Python) snippet for a small CKKS matrix multiplication (2x2 or 4x4). Summarize how you replaced calls with Python equivalents, ensuring correctness. and place explanations in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=RAG===
+===INDEX=2===
+"Look for how vectors organizes data packing for neural network ops 
+   (like convolution or fully connected layers). Convert that approach 
+   into a TenSEAL (Python)-based matrix multiplication, explaining parameter setup/rotation. Provide the final snippet, noting how I'd test (A, B) from Python. with code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=RAG===
+===INDEX=3===
+"Use the rotation and addition concepts from vectors mentioned in TenSEAL 
+   to create a homomorphic matrix multiply in Python. 
+   Show how I'd load A and B, do repeated multiplications, sum for final result, 
+   and verify correctness. All commentary in code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=RAG===
+===INDEX=4===
+"Retrieve references from vectors about layering multiple multiplications 
+   and additions. Then craft a TenSEAL (Python) snippet demonstrating 
+   matrix multiplication with CKKS. Clarify differences (like cc->EvalAtIndex), 
+   show how I'd test with Python (A, B). with code comments."
+===END===
+
+===TASK=MatrixMultiplication===
+===TECHNIQUE=RAG===
+===INDEX=5===
+"Based on vectors above, produce a simple TenSEAL (Python) example of matrix multiplication 
+   (2D array) under CKKS. Provide an overview of partial sums, final decryption check, 
+   mention how to pass (A, B) from Python. with explanations in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Prompting===
+===INDEX=1===
+"Explain in detail how to do a 2D convolution under CKKS in TenSEAL (Python) for a single-channel 10×10 input with a 3×3 kernel. I have testcases (input, weight, bias, output) from torch. Show how I'd encrypt the input, apply convolution, verify decrypted result equals output, and include all explanation in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Prompting===
+===INDEX=2===
+"Walk me through a homomorphic 2D convolution pipeline in TenSEAL (Python). The shapes are (1, in_ch=1, h=10, w=10) convolved by (out_ch=1, in_ch=1, kh=3, kw=3). Outline how I'd pass `input, weight, bias` from Python, produce the homomorphic output, confirm it matches torch's output, and add all commentary in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Prompting===
+===INDEX=3===
+"Please detail the steps of building a CKKS-based conv2d in TenSEAL (Python) for a 3×3 kernel on a 10×10 input. I want to see how you'll handle no padding, producing an 8×8 output matching torch. Summarize correctness testing, and use code comments for all explanation."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Prompting===
+===INDEX=4===
+"Act like a cryptography teacher: describe how you'd implement a 2D convolution in TenSEAL (Python) for input shape (10,10) with a (3,3) kernel. Show how to load (input, weight, bias) from torch, do the homomorphic operation, and compare decrypted result to output, with code comments so it can be run directly."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Prompting===
+===INDEX=5===
+"Think about a small 2D convolution in CKKS using TenSEAL (Python). If I have (input, weight, bias, output) from torch, how do I handle each 3×3 patch? Provide final code verifying correctness vs. output, placing your entire explanation in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Decoding===
+===INDEX=1===
+"Generate multiple Python code snippets for a 2D CKKS convolution (3×3 kernel on 10×10 input) in TenSEAL (Python), but present only one best snippet. Show how I'd handle (input, weight, bias, output) from Python and confirm correctness, with code comments for direct run."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Decoding===
+===INDEX=2===
+"Use beam search or another multi-solution approach to produce candidate solutions for a 2D CKKS convolution in TenSEAL (Python). Finally, present only the single top snippet describing how (input, weight, bias) is processed, how we compare the decrypted result to output, using code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Decoding===
+===INDEX=3===
+"Create multiple variations of a CKKS-based 2D convolution in TenSEAL (Python) by adjusting scale or polynomial modulus. However, return only the final best snippet. It should show how to consume (input, weight, bias) from Python, verify the decrypted output matches torch, and place explanations in comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Decoding===
+===INDEX=4===
+"Internally generate multiple solutions (via top-k sampling) for a homomorphic conv2d in TenSEAL (Python). In the end, provide just the single best snippet. Show how to handle the sliding window over the 10×10 input, multiply by the 3×3 kernel, add bias, and compare decrypted result to torch output, with code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=Decoding===
+===INDEX=5===
+"Produce multiple candidate codes for a 2D CKKS convolution in TenSEAL (Python), each with different multiplicative depths. Then reveal only your single best approach, demonstrating how I'd pass (input, weight, bias) from Python and verify correctness vs. output. Return that final snippet, with commentary in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=SelfImprovement===
+===INDEX=1===
+"Generate an initial snippet for CKKS-based conv2d in TenSEAL (Python), where input=10×10, weight=3×3, single output channel. Then do a self-check for issues (missing bias or patch errors), showing the improved version matching the torch output. Put all commentary in code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=SelfImprovement===
+===INDEX=2===
+"Write a small convolution example in TenSEAL (Python) for (1×1×10×10) input with (1×1×3×3) filters. After generating, self-audit for rotation or indexing errors. Provide the corrected snippet that decrypts to the same torch output, with code comments for clarity."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=SelfImprovement===
+===INDEX=3===
+"Draft a Python program for a CKKS-based 2D convolution in TenSEAL (Python). Then systematically review your approach to each 3×3 patch. If logic or scaling issues arise, fix them and show the final snippet, verifying correctness vs. output, placing explanations in comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=SelfImprovement===
+===INDEX=4===
+"Construct a homomorphic 2D convolution pipeline in TenSEAL (Python) for a 10×10 input. After generating, re-check partial products and adding bias, finalize it. Demonstrate the decrypted result aligns with torch output, using code comments for clarity."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=SelfImprovement===
+===INDEX=5===
+"Produce an initial CKKS conv2d in TenSEAL (Python) with a 3×3 kernel. Then walk through encryption, patch extraction, multiplication, sum, bias, checking for mismatches. Provide polished code yielding correct output from testcases_conv2d, with comments for direct run."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=RAG===
+===INDEX=1===
+"Check the convolution sections in above vectors. Adapt that logic into a small 2D convolution under CKKS in TenSEAL (Python). Show repeated multiplications for each patch, partial sums, bias. Summarize verifying final output vs. Python. with code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=RAG===
+===INDEX=2===
+"Please retrieve lines from above vector that demonstrate 'windowed' operations or repeated slot rotations akin to convolution. Convert them to a TenSEAL (Python) snippet with a 3x3 kernel on 10x10 input. Summarize syntax differences, show how I'd test correctness. code comments included."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=RAG===
+===INDEX=3===
+"Use the code in vector that shows how multiple ciphertext operations apply to conv layers. Then produce an illustrative snippet in TenSEAL (Python) for a single convolution pass: input × kernel + bias. Outline partial sums, multiply, final decryption, referencing Python's output. with code comments."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=RAG===
+===INDEX=4===
+"Look at how vectors might load/store data for convolution filters. Rewrite for TenSEAL (Python), focusing on packing input and kernel. Provide the final snippet for a homomorphic 2D convolution, noting key differences, and confirm correctness with Python.with comments in code."
+===END===
+
+===TASK=Convolution===
+===TECHNIQUE=RAG===
+===INDEX=5===
+"Search your local references for 'EvalConv2D' or repeated Multiply/Add in cifar10.cpp. Rework that approach into a TenSEAL (Python) code snippet for a 2D convolution (3x3 kernel, 10x10 input). Summarize changes (function calls, parameters), how I'd test the decrypted output vs. Python's result. with code comments."
+===END===
